@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>音乐分享 - TechBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景动画 -->
+    <div class="bg-animation">
+        <div class="particles"></div>
+        <div class="grid-lines"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>TechBlog</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">首页</a></li>
+                <li><a href="articles.html" class="nav-link">文章</a></li>
+                <li><a href="software.html" class="nav-link">软件</a></li>
+                <li><a href="music.html" class="nav-link active">音乐</a></li>
+                <li><a href="about.html" class="nav-link">关于</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">
+                <i class="fas fa-music"></i>
+                音乐分享
+            </h1>
+            
+            <div class="music-player-section">
+                <div class="music-player">
+                    <div class="album-art">
+                        <div class="vinyl-record">
+                            <div class="vinyl-center"></div>
+                        </div>
+                    </div>
+                    <div class="player-info">
+                        <h3 class="song-title">夜的钢琴曲五</h3>
+                        <p class="artist">石进</p>
+                    </div>
+                    <div class="player-controls">
+                        <button class="control-btn"><i class="fas fa-step-backward"></i></button>
+                        <button class="control-btn play-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn"><i class="fas fa-step-forward"></i></button>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="70">
+                    </div>
+                </div>
+            </div>
+
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-header">
+                        <div class="album-cover">
+                            <div class="cover-placeholder music"></div>
+                        </div>
+                        <div class="music-info">
+                            <h3>夜的钢琴曲五</h3>
+                            <p class="artist">石进</p>
+                            <div class="music-meta">
+                                <span><i class="fas fa-clock"></i> 4:32</span>
+                                <span><i class="fas fa-heart"></i> 1.2k</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="music-description">
+                        一首安静的钢琴曲，适合夜晚独自聆听。石进的钢琴作品以其纯净的旋律和深情的表达而闻名。
+                    </p>
+                    <div class="music-tags">
+                        <span class="tag">钢琴</span>
+                        <span class="tag">轻音乐</span>
+                        <span class="tag">治愈</span>
+                    </div>
+                    <div class="music-actions">
+                        <button class="action-btn"><i class="fas fa-play"></i> 播放</button>
+                        <button class="action-btn"><i class="fas fa-heart"></i> 喜欢</button>
+                    </div>
+                </div>
+
+                <div class="music-card">
+                    <div class="music-header">
+                        <div class="album-cover">
+                            <div class="cover-placeholder music"></div>
+                        </div>
+                        <div class="music-info">
+                            <h3>River Flows In You</h3>
+                            <p class="artist">Yiruma</p>
+                            <div class="music-meta">
+                                <span><i class="fas fa-clock"></i> 3:45</span>
+                                <span><i class="fas fa-heart"></i> 2.1k</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="music-description">
+                        李闰珉的经典钢琴曲，旋律优美流畅，如流水般温柔。是钢琴爱好者必听的经典作品之一。
+                    </p>
+                    <div class="music-tags">
+                        <span class="tag">钢琴</span>
+                        <span class="tag">经典</span>
+                        <span class="tag">抒情</span>
+                    </div>
+                    <div class="music-actions">
+                        <button class="action-btn"><i class="fas fa-play"></i> 播放</button>
+                        <button class="action-btn"><i class="fas fa-heart"></i> 喜欢</button>
+                    </div>
+                </div>
+
+                <div class="music-card">
+                    <div class="music-header">
+                        <div class="album-cover">
+                            <div class="cover-placeholder electronic"></div>
+                        </div>
+                        <div class="music-info">
+                            <h3>Midnight City</h3>
+                            <p class="artist">M83</p>
+                            <div class="music-meta">
+                                <span><i class="fas fa-clock"></i> 4:03</span>
+                                <span><i class="fas fa-heart"></i> 856</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="music-description">
+                        法国电子音乐组合M83的代表作，充满未来感的电子音效，营造出梦幻的午夜城市氛围。
+                    </p>
+                    <div class="music-tags">
+                        <span class="tag">电子</span>
+                        <span class="tag">氛围</span>
+                        <span class="tag">现代</span>
+                    </div>
+                    <div class="music-actions">
+                        <button class="action-btn"><i class="fas fa-play"></i> 播放</button>
+                        <button class="action-btn"><i class="fas fa-heart"></i> 喜欢</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-code"></i> TechBlog</h3>
+                    <p>用代码改变世界，用技术连接未来</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="articles.html">文章</a></li>
+                        <li><a href="software.html">软件</a></li>
+                        <li><a href="music.html">音乐</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechBlog. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

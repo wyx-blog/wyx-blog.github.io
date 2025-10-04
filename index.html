@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBlog - 科技博客</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景动画 -->
+    <div class="bg-animation">
+        <div class="particles"></div>
+        <div class="grid-lines"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>TechBlog</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">首页</a></li>
+                <li><a href="articles.html" class="nav-link">文章</a></li>
+                <li><a href="software.html" class="nav-link">软件</a></li>
+                <li><a href="music.html" class="nav-link">音乐</a></li>
+                <li><a href="about.html" class="nav-link">关于</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <!-- 英雄区域 -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="typing-text">欢迎来到我的科技世界</span>
+                </h1>
+                <p class="hero-subtitle">探索代码的奥秘，分享技术的魅力</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('articles')">
+                        <i class="fas fa-book"></i> 阅读文章
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('features')">
+                        <i class="fas fa-rocket"></i> 探索更多
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="tech-glow"></div>
+            </div>
+        </section>
+
+        <!-- 特色区域 -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">我的科技空间</h2>
+                <div class="features-grid">
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="feature-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>技术文章</h3>
+                        <p>分享编程经验、技术教程和开发心得</p>
+                        <a href="articles.html" class="feature-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>软件推荐</h3>
+                        <p>精选实用软件工具，提升工作效率</p>
+                        <a href="software.html" class="feature-link">查看推荐 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="feature-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>音乐分享</h3>
+                        <p>分享喜欢的音乐，享受科技与艺术的结合</p>
+                        <a href="music.html" class="feature-link">聆听音乐 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 最新动态 -->
+        <section class="latest">
+            <div class="container">
+                <h2 class="section-title">最新动态</h2>
+                <div class="latest-grid">
+                    <article class="latest-card">
+                        <div class="latest-image">
+                            <div class="image-placeholder tech"></div>
+                        </div>
+                        <div class="latest-content">
+                            <div class="latest-meta">
+                                <span class="date"><i class="fas fa-calendar"></i> 2024-01-15</span>
+                                <span class="category">技术</span>
+                            </div>
+                            <h3>JavaScript ES2024 新特性探索</h3>
+                            <p>深入了解JavaScript最新版本带来的强大功能，包括新的语法糖和API...</p>
+                            <a href="articles.html" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    
+                    <article class="latest-card">
+                        <div class="latest-image">
+                            <div class="image-placeholder software"></div>
+                        </div>
+                        <div class="latest-content">
+                            <div class="latest-meta">
+                                <span class="date"><i class="fas fa-calendar"></i> 2024-01-10</span>
+                                <span class="category">软件</span>
+                            </div>
+                            <h3>VS Code 插件推荐：提升开发效率的必备工具</h3>
+                            <p>分享几款让前端开发事半功倍的VS Code插件，让你的编码体验更加流畅...</p>
+                            <a href="software.html" class="read-more">查看详情 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-code"></i> TechBlog</h3>
+                    <p>用代码改变世界，用技术连接未来</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="articles.html">文章</a></li>
+                        <li><a href="software.html">软件</a></li>
+                        <li><a href="music.html">音乐</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechBlog. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

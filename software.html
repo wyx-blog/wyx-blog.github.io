@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>软件推荐 - TechBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景动画 -->
+    <div class="bg-animation">
+        <div class="particles"></div>
+        <div class="grid-lines"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>TechBlog</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">首页</a></li>
+                <li><a href="articles.html" class="nav-link">文章</a></li>
+                <li><a href="software.html" class="nav-link active">软件</a></li>
+                <li><a href="music.html" class="nav-link">音乐</a></li>
+                <li><a href="about.html" class="nav-link">关于</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">
+                <i class="fas fa-desktop"></i>
+                精选软件
+            </h1>
+            
+            <div class="software-categories">
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="development">开发工具</button>
+                    <button class="tab-btn" data-category="productivity">效率工具</button>
+                    <button class="tab-btn" data-category="design">设计工具</button>
+                    <button class="tab-btn" data-category="utilities">实用工具</button>
+                </div>
+
+                <!-- 开发工具 -->
+                <div class="software-grid active" data-category="development">
+                    <div class="software-card">
+                        <div class="software-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23007acc'/%3E%3Ctext x='50' y='55' text-anchor='middle' fill='white' font-size='20' font-family='Arial'%3EVSC%3C/text%3E%3C/svg%3E" alt="VS Code" class="software-icon">
+                            <div class="software-info">
+                                <h3>Visual Studio Code</h3>
+                                <div class="software-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="software-description">
+                            微软开发的免费代码编辑器，支持几乎所有编程语言，拥有丰富的插件生态系统，是现代开发者的首选IDE。
+                        </p>
+                        <div class="software-tags">
+                            <span class="tag">免费</span>
+                            <span class="tag">跨平台</span>
+                            <span class="tag">插件丰富</span>
+                        </div>
+                        <div class="software-links">
+                            <a href="#" class="software-link">官网下载</a>
+                            <a href="#" class="software-link">使用教程</a>
+                        </div>
+                    </div>
+
+                    <div class="software-card">
+                        <div class="software-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7df1e'/%3E%3Ctext x='50' y='55' text-anchor='middle' fill='black' font-size='16' font-family='Arial'%3EGT%3C/text%3E%3C/svg%3E" alt="Git" class="software-icon">
+                            <div class="software-info">
+                                <h3>Git</h3>
+                                <div class="software-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="software-description">
+                            分布式版本控制系统，是现代软件开发中不可或缺的工具，用于代码管理和团队协作。
+                        </p>
+                        <div class="software-tags">
+                            <span class="tag">免费</span>
+                            <span class="tag">版本控制</span>
+                            <span class="tag">团队协作</span>
+                        </div>
+                        <div class="software-links">
+                            <a href="#" class="software-link">官网下载</a>
+                            <a href="#" class="software-link">使用教程</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 效率工具 -->
+                <div class="software-grid" data-category="productivity">
+                    <div class="software-card">
+                        <div class="software-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ff6b35'/%3E%3Ctext x='50' y='55' text-anchor='middle' fill='white' font-size='16' font-family='Arial'%3EN%3C/text%3E%3C/svg%3E" alt="Notion" class="software-icon">
+                            <div class="software-info">
+                                <h3>Notion</h3>
+                                <div class="software-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="software-description">
+                            全能型笔记应用，集成了笔记、任务管理、数据库等功能，是个人知识管理的绝佳工具。
+                        </p>
+                        <div class="software-tags">
+                            <span class="tag">免费</span>
+                            <span class="tag">笔记</span>
+                            <span class="tag">知识管理</span>
+                        </div>
+                        <div class="software-links">
+                            <a href="#" class="software-link">官网下载</a>
+                            <a href="#" class="software-link">使用教程</a>
+                        </div>
+                    </div>
+
+                    <div class="software-card">
+                        <div class="software-header">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2300c853'/%3E%3Ctext x='50' y='55' text-anchor='middle' fill='white' font-size='16' font-family='Arial'%3ET%3C/text%3E%3C/svg%3E" alt="Todoist" class="software-icon">
+                            <div class="software-info">
+                                <h3>Todoist</h3>
+                                <div class="software-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>4.5</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="software-description">
+                            强大的任务管理工具，支持项目管理、优先级设置、提醒功能，帮助你高效管理日常任务。
+                        </p>
+                        <div class="software-tags">
+                            <span class="tag">免费</span>
+                            <span class="tag">任务管理</span>
+                            <span class="tag">生产力</span>
+                        </div>
+                        <div class="software-links">
+                            <a href="#" class="software-link">官网下载</a>
+                            <a href="#" class="software-link">使用教程</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-code"></i> TechBlog</h3>
+                    <p>用代码改变世界，用技术连接未来</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="articles.html">文章</a></li>
+                        <li><a href="software.html">软件</a></li>
+                        <li><a href="music.html">音乐</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechBlog. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

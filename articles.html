@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术文章 - TechBlog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景动画 -->
+    <div class="bg-animation">
+        <div class="particles"></div>
+        <div class="grid-lines"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>TechBlog</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">首页</a></li>
+                <li><a href="articles.html" class="nav-link active">文章</a></li>
+                <li><a href="software.html" class="nav-link">软件</a></li>
+                <li><a href="music.html" class="nav-link">音乐</a></li>
+                <li><a href="about.html" class="nav-link">关于</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">
+                <i class="fas fa-file-alt"></i>
+                技术文章
+            </h1>
+            
+            <div class="articles-grid">
+                <!-- 文章卡片 1 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="image-placeholder code"></div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> 2024-01-15</span>
+                            <span class="category">JavaScript</span>
+                            <span class="read-time">5分钟阅读</span>
+                        </div>
+                        <h2 class="article-title">JavaScript ES2024 新特性深度解析</h2>
+                        <p class="article-excerpt">
+                            深入探索JavaScript最新版本ES2024带来的革命性特性，包括新的语法糖、异步处理改进和强大的API扩展。从实用角度分析这些新特性如何提升我们的开发效率和代码质量...
+                        </p>
+                        <div class="article-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">ES2024</span>
+                            <span class="tag">前端</span>
+                        </div>
+                        <a href="#" class="read-article">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- 文章卡片 2 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="image-placeholder react"></div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> 2024-01-10</span>
+                            <span class="category">React</span>
+                            <span class="read-time">8分钟阅读</span>
+                        </div>
+                        <h2 class="article-title">React 18 并发特性实战指南</h2>
+                        <p class="article-excerpt">
+                            React 18带来了令人兴奋的并发特性，包括Suspense改进、自动批处理和并发渲染。本文通过实际项目案例，教你如何在实际开发中运用这些新特性，构建更流畅的用户体验...
+                        </p>
+                        <div class="article-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">并发</span>
+                            <span class="tag">性能优化</span>
+                        </div>
+                        <a href="#" class="read-article">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- 文章卡片 3 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="image-placeholder css"></div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> 2024-01-05</span>
+                            <span class="category">CSS</span>
+                            <span class="read-time">4分钟阅读</span>
+                        </div>
+                        <h2 class="article-title">现代CSS布局技巧：Grid与Flexbox完美结合</h2>
+                        <p class="article-excerpt">
+                            掌握现代CSS布局的核心技术，学习如何将CSS Grid和Flexbox有机结合，创建响应式、灵活且美观的网页布局。从基础概念到高级应用，全面提升你的CSS布局能力...
+                        </p>
+                        <div class="article-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">布局</span>
+                            <span class="tag">响应式</span>
+                        </div>
+                        <a href="#" class="read-article">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-code"></i> TechBlog</h3>
+                    <p>用代码改变世界，用技术连接未来</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="articles.html">文章</a></li>
+                        <li><a href="software.html">软件</a></li>
+                        <li><a href="music.html">音乐</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechBlog. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
